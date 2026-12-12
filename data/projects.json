@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12T00:00:00.000Z",
+  "projects": [
+    {
+      "id": "prj_fpm_001",
+      "slug": "freelancer-projects-manager",
+      "status": "published",
+      "featured": true,
+      "category": "Desktop Automation",
+      "type": {
+        "ar": "أداة أتمتة سطح المكتب وإدارة Workflows",
+        "en": "Desktop Automation & Workflow Tool"
+      },
+      "title": {
+        "ar": "Freelancer Projects Manager — FPM",
+        "en": "Freelancer Projects Manager — FPM"
+      },
+      "summary": {
+        "ar": "تطبيق Python لإدارة مشاريع المستقلين وتنظيم مجلدات العملاء والمراجعات وإصدارات التسليم من مكان واحد.",
+        "en": "A Python desktop utility for organizing freelancer projects, client folders, revisions, and delivery packages."
+      },
+      "problem": {
+        "ar": "يخسر المستقلون وقتًا كبيرًا في إنشاء مجلدات العملاء يدويًا، وإدارة المراجعات والإصدارات بشكل عشوائي، وتجهيز حزم التسليم لكل مشروع بشكل متكرر.",
+        "en": "Freelancers lose significant billable time manually creating client directories, mismanaging revisions and version confusion, and manually compiling delivery packages for every project."
+      },
+      "solution": {
+        "ar": "تطبيق Python مستقل لسطح المكتب يقوم تلقائيًا بإنشاء هيكل مجلدات موحد للعملاء، وتتبع المراجعات والإصدارات، وتجميع ملفات العميل المكتملة في حزمة ZIP نظيفة بنقرة واحدة.",
+        "en": "A standalone Python desktop application that automatically scaffolds standardized client folder hierarchies, tracks version revisions, and packages completed client files into a clean ZIP bundle with one click."
+      },
+      "result": {
+        "ar": "تم إلغاء إعداد المجلدات اليدوي بالكامل، وإزالة مخاطر تسليم إصدارات خاطئة، وتقليل وقت تجهيز المشروع من 15 دقيقة إلى نقرة واحدة.",
+        "en": "Eliminated manual folder setup entirely, removed risk of delivering wrong file versions, and cut project packaging time from 15 minutes down to a single click."
+      },
+      "features": [
+        {
+          "ar": "إنشاء تلقائي لهيكل المجلدات والمسارات",
+          "en": "Automated project folder & directory structure creation"
+        },
+        {
+          "ar": "إدارة منظمة للإصدارات وتتبع المراجعات",
+          "en": "Systematic version management & revision tracking"
+        },
+        {
+          "ar": "إنشاء حزمة ZIP تلقائية بنقرة واحدة لتسليم العميل",
+          "en": "One-click automated ZIP package generation for client delivery"
+        },
+        {
+          "ar": "تكامل مع قائمة السياق في Windows للوصول الفوري",
+          "en": "Windows context-menu integration for instant access"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "OOP",
+        "File Automation",
+        "PyInstaller"
+      ],
+      "cover": {
+        "path": "images/fpm-preview.png",
+        "alt": {
+          "ar": "معاينة Freelancer Projects Manager",
+          "en": "Freelancer Projects Manager preview"
+        },
+        "visibility": "public"
+      },
+      "gallery": [],
+      "sections": [],
+      "resources": [],
+      "links": [
+        {
+          "id": "lnk_fpm_github",
+          "label": {
+            "ar": "عرض المشروع على GitHub",
+            "en": "View on GitHub"
+          },
+          "url": "https://github.com/OmarYasser-Dev/FPM",
+          "kind": "github",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-10-03T00:00:00.000Z",
+      "updatedAt": "2026-10-03T00:00:00.000Z",
+      "sortOrder": 0
+    },
+    {
+      "id": "prj_pdf_002",
+      "slug": "automated-product-pdf-catalog",
+      "status": "published",
+      "featured": false,
+      "category": "Web Scraping & Data Processing",
+      "type": {
+        "ar": "خط إنتاج Scraping ومستندات متكامل",
+        "en": "End-to-End Scraping & Document Pipeline"
+      },
+      "title": {
+        "ar": "Automated Product PDF Catalog",
+        "en": "Automated Product PDF Catalog"
+      },
+      "summary": {
+        "ar": "خط إنتاج آلي يجمع بيانات المنتجات من المتاجر الإلكترونية وينظفها ثم يحولها إلى كتالوجات PDF تدعم العربية.",
+        "en": "An automated pipeline that extracts product data from e-commerce stores, cleans it, and generates Arabic-ready PDF catalogs."
+      },
+      "problem": {
+        "ar": "جمع معلومات المنتجات والأسعار والصور يدويًا من المتاجر الإلكترونية لتنسيق كتالوجات PDF عملية متكررة جدًا، وعرضة لأخطاء النسخ واللصق، وتستغرق ساعات من العمل اليدوي لكل كتالوج.",
+        "en": "Manually collecting product information, prices, and images from e-commerce stores to format print/PDF catalogs is highly repetitive, prone to copy-paste errors, and takes hours of manual work per catalog."
+      },
+      "solution": {
+        "ar": "نظام أتمتة متكامل بـ Python يقوم بسحب بيانات المنتجات الحية عبر Playwright و Requests، وتنظيم السجلات والتحقق منها باستخدام Pandas، وإنشاء كتالوجات PDF جاهزة للنشر عبر ReportLab مع دعم كامل لـ RTL العربي.",
+        "en": "An automated Python workflow that scrapes live product data and assets via Playwright & Requests, structures and validates records with Pandas, and generates publication-ready PDF catalogs via ReportLab with Arabic RTL support."
+      },
+      "result": {
+        "ar": "تقليل وقت إنشاء الكتالوج من أكثر من 4 ساعات من التجميع اليدوي إلى أقل من دقيقتين من التنفيذ التلقائي، مع دقة بيانات 100% وتصميم احترافي موحد.",
+        "en": "Reduced catalog generation time from 4+ hours of manual assembly down to under 2 minutes of automated execution, with 100% data accuracy and consistent professional layout."
+      },
+      "features": [
+        {
+          "ar": "تصميم شبكي تلقائي مع بطاقات منتجات ديناميكية",
+          "en": "Automated grid layout with dynamic product cards"
+        },
+        {
+          "ar": "تحميل الصور ديناميكيًا وتضمينها بأبعاد متناسقة",
+          "en": "Dynamic image downloading and proportional embedding"
+        },
+        {
+          "ar": "معالجة كاملة للنص العربي ودعم RTL",
+          "en": "Full Arabic text reshaping & right-to-left (RTL) support"
+        },
+        {
+          "ar": "تنسيق العملات ديناميكيًا وترقيم صفحات الكتالوج",
+          "en": "Dynamic currency formatting and catalog pagination"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Playwright",
+        "Pandas",
+        "ReportLab",
+        "Arabic Text Processing"
+      ],
+      "cover": {
+        "path": "images/Automated Product PDF Catalog.jfif",
+        "alt": {
+          "ar": "معاينة كتالوج المنتجات PDF",
+          "en": "Automated product PDF catalog preview"
+        },
+        "visibility": "public"
+      },
+      "gallery": [],
+      "sections": [
+        {
+          "id": "sec_pdf_pipeline",
+          "title": {
+            "ar": "خط سير العمل",
+            "en": "Workflow Pipeline"
+          },
+          "body": {
+            "ar": "الموقع ← استخراج البيانات ← تنظيف البيانات باستخدام Pandas ← إنشاء كتالوج PDF",
+            "en": "Website → Data extraction → Data cleaning with Pandas → PDF catalog generation"
+          }
+        }
+      ],
+      "resources": [],
+      "links": [
+        {
+          "id": "lnk_pdf_github",
+          "label": {
+            "ar": "عرض المشروع على GitHub",
+            "en": "View on GitHub"
+          },
+          "url": "https://github.com/OmarYasser-Dev/Automated-Product-PDF-Catalog",
+          "kind": "github",
+          "visibility": "public"
+        }
+      ],
+      "createdAt": "2026-10-03T00:00:00.000Z",
+      "updatedAt": "2026-10-03T00:00:00.000Z",
+      "sortOrder": 1
+    }
+  ]
+}

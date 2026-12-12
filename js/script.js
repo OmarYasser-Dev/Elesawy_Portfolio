@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Validate Name
       const nameVal = nameInput.value.trim();
       if (!nameVal) {
-        nameError.textContent = 'Please enter your name.';
+        nameError.textContent = i18n.t('form.error.name');
         nameInput.classList.add('error');
         isValid = false;
       }
@@ -185,11 +185,11 @@ document.addEventListener('DOMContentLoaded', () => {
       // Validate Email
       const emailVal = emailInput.value.trim();
       if (!emailVal) {
-        emailError.textContent = 'Please enter your email address.';
+        emailError.textContent = i18n.t('form.error.email.empty');
         emailInput.classList.add('error');
         isValid = false;
       } else if (!isValidEmail(emailVal)) {
-        emailError.textContent = 'Please enter a valid email address.';
+        emailError.textContent = i18n.t('form.error.email.invalid');
         emailInput.classList.add('error');
         isValid = false;
       }
@@ -197,11 +197,11 @@ document.addEventListener('DOMContentLoaded', () => {
       // Validate Message
       const messageVal = messageInput.value.trim();
       if (!messageVal) {
-        messageError.textContent = 'Please enter your message.';
+        messageError.textContent = i18n.t('form.error.message.empty');
         messageInput.classList.add('error');
         isValid = false;
       } else if (messageVal.length < 10) {
-        messageError.textContent = 'Message must be at least 10 characters long.';
+        messageError.textContent = i18n.t('form.error.message.short');
         messageInput.classList.add('error');
         isValid = false;
       }
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Set sending state
       submitBtn.disabled = true;
       submitBtn.innerHTML = `
-        <span>Sending Message...</span>
+        <span>${i18n.t('form.sending')}</span>
         <svg class="animate-spin" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
       `;
 
@@ -237,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (response.ok && data && (data.success === 'true' || data.success === true)) {
           formAlert.className = 'form-alert success';
-          formAlert.textContent = 'Thank you! Your message has been sent successfully.';
+          formAlert.textContent = i18n.t('form.success');
           contactForm.reset();
 
           setTimeout(() => {
@@ -247,7 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (data && data.message) {
           if (data.message.includes('Activation') || data.message.includes('activate') || data.message.includes('Activate')) {
             formAlert.className = 'form-alert success';
-            formAlert.textContent = 'Form activation email has been sent to omaryasser.dev12@gmail.com. Please check your inbox/spam and click "Activate Form".';
+            formAlert.textContent = i18n.t('form.error.activation');
           } else {
             formAlert.className = 'form-alert error';
             formAlert.textContent = data.message;
@@ -258,14 +258,14 @@ document.addEventListener('DOMContentLoaded', () => {
       } catch (err) {
         formAlert.className = 'form-alert error';
         if (window.location.protocol === 'file:') {
-          formAlert.innerHTML = `Form submission requires a web server (e.g. Live Server or live website) and does not work via local <code>file:///</code> path. You can also contact directly at <a href="mailto:omaryasser.dev12@gmail.com" style="text-decoration:underline; font-weight:600; color:inherit;">omaryasser.dev12@gmail.com</a>.`;
+          formAlert.innerHTML = i18n.t('form.error.file');
         } else {
-          formAlert.innerHTML = `Unable to send message right now. You can reach out directly via email at <a href="mailto:omaryasser.dev12@gmail.com" style="text-decoration:underline; font-weight:600; color:inherit;">omaryasser.dev12@gmail.com</a>.`;
+          formAlert.innerHTML = i18n.t('form.error.generic');
         }
       } finally {
         submitBtn.disabled = false;
         submitBtn.innerHTML = `
-          <span>Send Message</span>
+          <span>${i18n.t('form.submit')}</span>
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
         `;
       }
