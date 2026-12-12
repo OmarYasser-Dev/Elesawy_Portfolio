@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:46:42.290Z",
+  "updatedAt": "2026-12-12T15:01:58.437Z",
   "projects": [
     {
       "id": "prj_fpm_001",
@@ -61,7 +61,8 @@
         "alt": {
           "ar": "fpm-preview.png",
           "en": "fpm-preview.png"
-        }
+        },
+        "visibility": "public"
       },
       "gallery": [],
       "sections": [],
@@ -147,7 +148,8 @@
         "alt": {
           "ar": "معاينة كتالوج المنتجات PDF",
           "en": "Automated product PDF catalog preview"
-        }
+        },
+        "visibility": "public"
       },
       "gallery": [],
       "sections": [
