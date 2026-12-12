@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:43:44.128Z",
+  "updatedAt": "2026-12-12T14:44:54.810Z",
   "projects": [
     {
       "id": "prj_fpm_001",
@@ -9,7 +9,7 @@
       "featured": true,
       "category": "Desktop Automation",
       "type": {
-        "ar": "اي هبل",
+        "ar": "أداة أتمتة سطح المكتب وإدارة Workflows",
         "en": "Desktop Automation & Workflow Tool"
       },
       "title": {
@@ -83,7 +83,7 @@
         }
       ],
       "createdAt": "2026-10-03T00:00:00.000Z",
-      "updatedAt": "2026-12-12T14:43:41.690Z",
+      "updatedAt": "2026-12-12T14:44:52.513Z",
       "sortOrder": 0,
       "links": []
     },
