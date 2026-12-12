@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:44:54.810Z",
+  "updatedAt": "2026-12-12T14:46:42.290Z",
   "projects": [
     {
       "id": "prj_fpm_001",
@@ -57,10 +57,10 @@
         "PyInstaller"
       ],
       "cover": {
-        "path": "images/fpm-preview.png",
+        "path": "assets/projects/freelancer-projects-manager/fpm-preview-4fafe067.png",
         "alt": {
-          "ar": "معاينة Freelancer Projects Manager",
-          "en": "Freelancer Projects Manager preview"
+          "ar": "fpm-preview.png",
+          "en": "fpm-preview.png"
         }
       },
       "gallery": [],
@@ -83,7 +83,7 @@
         }
       ],
       "createdAt": "2026-10-03T00:00:00.000Z",
-      "updatedAt": "2026-12-12T14:44:52.513Z",
+      "updatedAt": "2026-12-12T14:46:33.866Z",
       "sortOrder": 0,
       "links": []
     },
