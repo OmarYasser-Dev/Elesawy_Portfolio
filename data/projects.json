@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:00:00.000Z",
+  "updatedAt": "2026-12-12T14:43:44.128Z",
   "projects": [
     {
       "id": "prj_fpm_001",
@@ -9,7 +9,7 @@
       "featured": true,
       "category": "Desktop Automation",
       "type": {
-        "ar": "أداة أتمتة سطح المكتب وإدارة Workflows",
+        "ar": "اي هبل",
         "en": "Desktop Automation & Workflow Tool"
       },
       "title": {
@@ -61,27 +61,31 @@
         "alt": {
           "ar": "معاينة Freelancer Projects Manager",
           "en": "Freelancer Projects Manager preview"
-        },
-        "visibility": "public"
+        }
       },
       "gallery": [],
       "sections": [],
-      "resources": [],
-      "links": [
+      "resources": [
         {
           "id": "lnk_fpm_github",
-          "label": {
+          "kind": "link",
+          "name": {
             "ar": "عرض المشروع على GitHub",
             "en": "View on GitHub"
           },
+          "description": {
+            "ar": "",
+            "en": ""
+          },
+          "category": "",
           "url": "https://github.com/OmarYasser-Dev/FPM",
-          "kind": "github",
           "visibility": "public"
         }
       ],
       "createdAt": "2026-10-03T00:00:00.000Z",
-      "updatedAt": "2026-10-03T00:00:00.000Z",
-      "sortOrder": 0
+      "updatedAt": "2026-12-12T14:43:41.690Z",
+      "sortOrder": 0,
+      "links": []
     },
     {
       "id": "prj_pdf_002",
@@ -143,8 +147,7 @@
         "alt": {
           "ar": "معاينة كتالوج المنتجات PDF",
           "en": "Automated product PDF catalog preview"
-        },
-        "visibility": "public"
+        }
       },
       "gallery": [],
       "sections": [
@@ -160,22 +163,27 @@
           }
         }
       ],
-      "resources": [],
-      "links": [
+      "resources": [
         {
           "id": "lnk_pdf_github",
-          "label": {
+          "kind": "link",
+          "name": {
             "ar": "عرض المشروع على GitHub",
             "en": "View on GitHub"
           },
+          "description": {
+            "ar": "",
+            "en": ""
+          },
+          "category": "",
           "url": "https://github.com/OmarYasser-Dev/Automated-Product-PDF-Catalog",
-          "kind": "github",
           "visibility": "public"
         }
       ],
       "createdAt": "2026-10-03T00:00:00.000Z",
       "updatedAt": "2026-10-03T00:00:00.000Z",
-      "sortOrder": 1
+      "sortOrder": 1,
+      "links": []
     }
   ]
 }
