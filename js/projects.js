@@ -25,7 +25,8 @@
     const title = localized(project.title, 'Untitled Project');
     const summary = localized(project.summary, '');
     const type = localized(project.type, project.category || 'Automation Project');
-    const image = project.cover?.visibility === 'public' ? asset(project.cover?.path || project.cover?.url) : '';
+    // Published manifests intentionally contain public items only; older manifests may omit visibility.
+    const image = project.cover && project.cover.visibility !== 'private' ? asset(project.cover.path || project.cover.url) : '';
     const tech = (project.technologies || []).slice(0, 5).map(item => `<span class="tech-tag">${escapeHTML(item)}</span>`).join('');
     const featured = project.featured ? ' featured-project' : '';
     const openLabel = lang() === 'ar' ? 'استكشف المشروع' : 'Explore project';

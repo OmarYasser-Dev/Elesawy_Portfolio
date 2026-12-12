@@ -11,7 +11,8 @@
 
   function render(p) {
     const title = val(p.title, 'Project');
-    const cover = p.cover?.visibility === 'public' ? asset(p.cover.path || p.cover.url) : '';
+    // The public catalogue is already filtered server-side; missing visibility means public here.
+    const cover = p.cover && p.cover.visibility !== 'private' ? asset(p.cover.path || p.cover.url) : '';
     document.title = `${title} | Omar Yasser`;
     document.querySelector('meta[name="description"]')?.setAttribute('content', val(p.summary, title));
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', `${title} | Omar Yasser`);
@@ -22,7 +23,7 @@
     const story = (label, text) => text ? `<article class="detail-story"><div class="detail-story-label">${label}</div><p>${safe(val(text))}</p></article>` : '';
     const sections = (p.sections || []).filter(s => s.visibility !== 'private').map(s => `<section class="detail-section"><h2>${safe(val(s.title, ''))}</h2><p class="detail-section-copy">${safe(val(s.body, ''))}</p></section>`).join('');
     const features = (p.features || []).map(f => `<div class="detail-feature">${safe(val(f))}</div>`).join('');
-    const gallery = (p.gallery || []).filter(g => g.visibility === 'public').map(g => `<img src="${safe(asset(g.path || g.url))}" alt="${safe(val(g.alt, title))}" loading="lazy">`).join('');
+    const gallery = (p.gallery || []).filter(g => g.visibility !== 'private').map(g => `<img src="${safe(asset(g.path || g.url))}" alt="${safe(val(g.alt, title))}" loading="lazy">`).join('');
     const publicResources = (p.resources || []).filter(r => r.visibility === 'public');
     const resources = publicResources.filter(r => r.kind !== 'link').map(r => {
       const ext = (r.fileName || '').split('.').pop().slice(0,5).toUpperCase() || 'FILE';
